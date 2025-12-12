@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Usuario</title>
+
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1>Bienvenido Usuario</h1>
+
+            <!-- Ver muebles -->
+            <div class="card">
+                <h2>Catálogo de muebles</h2>
+                <button id="btnCargarCatalogo">Cargar Catálogo</button>
+
+                <br><br>
+
+                <table id="catalogo">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Tipo</th>
+                            <th>Precio Base</th>
+                            <th>Stock</th>
+                            <th>Estado</th>
+                            <th>Tamaño</th>
+                            <th>Material</th>
+                        </tr>
+                    </thead>
+                    <tbody id="catalogoCuerpo"></tbody>
+                </table>
+
+                <br>
+
+                <p id="mensajeCatalogo"></p>
+            </div>
+
+            <!-- Cotizacion -->
+            <div class="card">
+                <h2>Cotización / Venta</h2>
+                <div>
+                    <label for="inputID">ID mueble</label>
+                    <input type="number" id="inputID" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="inputCantidad">Cantidad</label>
+                    <input type="number" id="inputCantidad" min="1" value="1" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="seleccionVariante">Variante:</label>
+                    <select id="seleccionVariante"></select>
+                </div><br>
+
+                <button id="btnAgregarCarrito">Agregar al carrito</button><br><br>
+                <p id="mensajeCarrito"></p><br>
+
+                <h3>Carrito</h3>
+                <table id="tablaCarrito">
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Tipo</th>
+                            <th>Tamaño</th>
+                            <th>Costo Base</th>
+                            <th>Variante</th>
+                            <th>Costo extra</th>
+                            <th>Cantidad</th>
+                            <th>Subtotal</th>
+                        </tr>
+                    </thead>
+                    <tbody id="carritoCuerpo"></tbody>
+                </table><br>
+
+                <p><strong>Total: </strong><span id="total">0</span></p><br>
+
+                <button id="btnConfirmarCotizacion">Confirmar Cotización</button><br><br>
+                <p id="mensajeConfirmacion"></p>
+            </div>
+
+            <script src="js/config.js"></script>
+            <script src="js/variantes.js"></script>
+            <script src="js/usuario.js"></script>
+        </div>
+    </body>
+</html>
